@@ -1,3 +1,4 @@
+<p align="center"> I am really unaware about problematic peoples so if you see me with some1 problematic please tell me!!
 <p align="center"> <img src="https://hitcount.dev/p/StarNelli1226/Alienelli%20/README.md.svg?label=Race+Points&labelColor=18b99f&countColor=012b30" alt="Hit Counter">
 <p align="center">  if u see me as 👽/🐯 or Lei in ur ata or sp im just so nervous to int in pt... 
 <details>
