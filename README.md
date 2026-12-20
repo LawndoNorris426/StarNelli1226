@@ -1,7 +1,7 @@
 <p align="center"> <img width="640" height="115" alt="willy page" src="https://github.com/user-attachments/assets/71134481-8784-4c82-9571-5cafb8a62c44" />
 <p align="center"> I am really unaware about problematic peoples so if you see me with some1 problematic please tell me!!
 <p align="center"> <img src="https://hitcount.dev/p/StarNelli1226/Alienelli%20/README.md.svg?label=Bite+Counts&labelColor=18b99f&countColor=012b30" alt="Hit Counter">
-<p align="center"> <img width="347" height="125" alt="tumblr_794e1205bfcdc4f7dcf18b3fb4b40a41_6aeab284_1280" src="https://github.com/user-attachments/assets/fbfbe084-c0ef-4c0e-bcc7-c2a656811d19" /> <img width="100" height="104,5" alt="indir" src="https://github.com/user-attachments/assets/bfb7831f-4731-4691-b28b-70510b47cf61" />
+<p align="center"> <img width="100" height="104,5" alt="indir" src="https://github.com/user-attachments/assets/bfb7831f-4731-4691-b28b-70510b47cf61" />
 <p align="center">  if u see me as 👽/🐯 or Lei in ur ata or sp im just so nervous to int in pt... 
  <details>
 <summary>𝐁𝐚𝐬𝐢𝐜𝐬 𝐚𝐛𝐭 𝐦𝐞</summary>
@@ -30,4 +30,5 @@
 </p>
 <p align="center"> <img width="512" height="100" alt="ererererer" src="https://github.com/user-attachments/assets/82e344a1-5a53-4098-ab44-445e0203f547" />
 <p align="center"> <img width="512" height="100" alt="yesyes" src="https://github.com/user-attachments/assets/cdac66d8-8ac6-4316-905b-49cddbadda5b" />
+<p align="center"> <img width="347" height="125" alt="tumblr_794e1205bfcdc4f7dcf18b3fb4b40a41_6aeab284_1280" src="https://github.com/user-attachments/assets/fbfbe084-c0ef-4c0e-bcc7-c2a656811d19" />
 <p align="center"> <img width="122" height="103" alt="Post by @clockbreadcroi · 3 images" src="https://github.com/user-attachments/assets/8de732f7-6c1e-46b8-82b0-89e5e57f0697" />  <img width="150" height="150" alt="Parrot" src="https://github.com/user-attachments/assets/c68bffe3-7e58-4b5d-a1ce-ec38b384c177" />
