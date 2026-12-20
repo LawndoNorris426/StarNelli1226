@@ -19,7 +19,6 @@
    <summary>𝐓𝐡𝐞 𝐞𝐦𝐨𝐣ı𝐞𝐬 𝐈 𝐮𝐬𝐞/𝐌𝐞𝐚𝐧𝐢𝐧𝐠𝐬</summary>
  📕/📚/📖--> Studying/reading - 💤(sleeping in game)/🌙--> Afk/busy - 🎨/🖌️--> Drawing/painting   (I'll uptade the rest later🙏🏼🙏🏼)
    </details>
-<img width="250" height="140,5" alt="teen titans go" src="https://github.com/user-attachments/assets/3bf09bda-41b3-43c3-b174-4b98f0101355" />
 <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=03BFB5&background=FFFFFF00&width=435&lines=Che+confusione%2C+sar%C3%A0+perch%C3%A9+ti+amo;%C3%88+un'emozione+che+cresce+piano+piano;Stringimi+forte+e+stammi+pi%C3%B9+vicino;Se+ci+sto+bene%2C+sar%C3%A0+perch%C3%A9+ti+amo" alt="Typing SVG" /></a>
 <p align="center"> Im playing pt from my laptop... so i might slow reply, disconnect often, might make misclick too much and might take some time to use expressions! pls forgive me 😔 and please don't mind my grammar/spelling mistakes...
 <p align="center"> <img width="540" height="400" alt="Tumblr" src="https://github.com/user-attachments/assets/12c3b03f-7f11-483f-8d6d-392d60128165" /> 
