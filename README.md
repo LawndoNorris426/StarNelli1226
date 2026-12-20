@@ -1,8 +1,7 @@
 <p align="center"> <img width="640" height="115" alt="willy page" src="https://github.com/user-attachments/assets/71134481-8784-4c82-9571-5cafb8a62c44" />
 <p align="center"> I am really unaware about problematic peoples so if you see me with some1 problematic please tell me!!
 <p align="center"> <img src="https://hitcount.dev/p/StarNelli1226/Alienelli%20/README.md.svg?label=Bite+Counts&labelColor=18b99f&countColor=012b30" alt="Hit Counter">
-<p align="center"> <img width="100" height="104,5" alt="indir" src="https://github.com/user-attachments/assets/bfb7831f-4731-4691-b28b-70510b47cf61" />
-<p align="center">  if u see me as 👽/🐯 or Lei in ur ata or sp im just so nervous to int in pt... 
+<p align="center"> <img width="100" height="104,5" alt="indir" src="https://github.com/user-attachments/assets/bfb7831f-4731-4691-b28b-70510b47cf61" /> 
  <details>
 <summary>𝐁𝐚𝐬𝐢𝐜𝐬 𝐚𝐛𝐭 𝐦𝐞</summary>
  Sometimes I overthink everything, even unintentionally, and because of this, I can be a bit introverted at times. Please forgive me and don’t be harsh or rude to me because of this behavior; I’m very sensitive about these matters. my mood swings a lot recently, so please dont take my unexpected moodswings personally!!! and I am highly sensitive and insecure person most of the time so please iwec! (check sp for more abt me!)
@@ -20,6 +19,7 @@
    <summary>𝐓𝐡𝐞 𝐞𝐦𝐨𝐣ı𝐞𝐬 𝐈 𝐮𝐬𝐞/𝐌𝐞𝐚𝐧𝐢𝐧𝐠𝐬</summary>
  📕/📚/📖--> Studying/reading - 💤(sleeping in game)/🌙--> Afk/busy - 🎨/🖌️--> Drawing/painting   (I'll uptade the rest later🙏🏼🙏🏼)
    </details>
+<img width="250" height="140,5" alt="teen titans go" src="https://github.com/user-attachments/assets/3bf09bda-41b3-43c3-b174-4b98f0101355" />
 <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=03BFB5&background=FFFFFF00&width=435&lines=Che+confusione%2C+sar%C3%A0+perch%C3%A9+ti+amo;%C3%88+un'emozione+che+cresce+piano+piano;Stringimi+forte+e+stammi+pi%C3%B9+vicino;Se+ci+sto+bene%2C+sar%C3%A0+perch%C3%A9+ti+amo" alt="Typing SVG" /></a>
 <p align="center"> Im playing pt from my laptop... so i might slow reply, disconnect often, might make misclick too much and might take some time to use expressions! pls forgive me 😔 and please don't mind my grammar/spelling mistakes...
 <p align="center"> <img width="540" height="400" alt="Tumblr" src="https://github.com/user-attachments/assets/12c3b03f-7f11-483f-8d6d-392d60128165" /> 
