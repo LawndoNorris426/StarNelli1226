@@ -17,7 +17,7 @@
    </details>
 <details> 
    <summary>𝐓𝐡𝐞 𝐞𝐦𝐨𝐣ı𝐞𝐬 𝐈 𝐮𝐬𝐞/𝐌𝐞𝐚𝐧𝐢𝐧𝐠𝐬</summary>
- 📕/📚/📖--> Studying/reading - 💤(sleeping in game)/🌙--> Afk/busy - 🎨/🖌️--> Drawing/painting   (I'll uptade the rest later🙏🏼🙏🏼)
+ 📕/📚/📖--> Studying/reading(slowreply) - 💤(sleeping in game)/🌙--> Afk/busy(slow/noreply) - 🎨/🖌️--> Drawing/painting(slow/noreply)   (I'll uptade the rest later🙏🏼🙏🏼)
    </details>
 <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=03BFB5&background=FFFFFF00&width=435&lines=Che+confusione%2C+sar%C3%A0+perch%C3%A9+ti+amo;%C3%88+un'emozione+che+cresce+piano+piano;Stringimi+forte+e+stammi+pi%C3%B9+vicino;Se+ci+sto+bene%2C+sar%C3%A0+perch%C3%A9+ti+amo" alt="Typing SVG" /></a>
 <p align="center"> Im playing pt from my laptop... so i might slow reply, disconnect often, might make misclick too much and might take some time to use expressions! pls forgive me 😔 and please don't mind my grammar/spelling mistakes...
