@@ -21,7 +21,7 @@
    </details>
 
 <p align="center"> Im playing pt from my laptop... so i might slow reply, disconnect often, might make misclick too much and might take some time to use expressions! pls forgive me 😔 and please don't mind my grammar/spelling mistakes...
-<img width="440" height="368" alt="#rossifumi  #valentinorossi #rossi46  #valentinorossi46 #valentinorossi46fans #vr46 #vr46fans #vr46ridersacademy #46 #46rossi" src="https://github.com/user-attachments/assets/6c61d515-b49a-49ca-8939-9f80456f0867" />
+<p align="center"> <img width="440" height="368" alt="#rossifumi  #valentinorossi #rossi46  #valentinorossi46 #valentinorossi46fans #vr46 #vr46fans #vr46ridersacademy #46 #46rossi" src="https://github.com/user-attachments/assets/6c61d515-b49a-49ca-8939-9f80456f0867" />
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31hqw6i54yfhrl77ynuni2fwtaau&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31hqw6i54yfhrl77ynuni2fwtaau&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=dark">
   </a>
